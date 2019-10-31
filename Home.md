@@ -1,5 +1,4 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DDWJ7zM3TH1w&psig=AOvVaw2Nms3e4I0mBvGXFi3s7v6t&ust=1572571389637000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCICqrYirxeUCFQAAAAAdAAAAABAD)Welcome to the MineSweeper wiki!
-Home 박범찬
+박범찬
 
 프로그램 개발 : 인터넷 기본소스
 
