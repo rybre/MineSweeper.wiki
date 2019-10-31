@@ -1,4 +1,4 @@
-Welcome to the MineSweeper wiki!
+![](file:///C:/Users/user/Desktop/%EC%A0%9C%EB%AA%A9%20%EC%97%86%EC%9D%8C.png)Welcome to the MineSweeper wiki!
 Home 박범찬
 
 프로그램 개발 : 인터넷 기본소스
