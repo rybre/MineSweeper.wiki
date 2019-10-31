@@ -4,16 +4,19 @@
 
 서버 개발 : DB테이블 작성, ERD
 
-개발 환경 : MYSQL WORKBENCH 8.0, MYSQL SERVER 5.7.26, JDBC, JAVAFX, eclipse oxygen, e(fx)clipse(marketplace)
+개발 환경 : MYSQL WORKBENCH 8.0, MYSQL SERVER 5.7.26, JDBC, JAVAFX, jdk1.8.0, eclipse oxygen, e(fx)clipse(marketplace)
+
+Build Path로 Add External jars file-> C:\Program Files\Java\jdk1.8.0_202\jre\lib\ext 내부의 jfxr 추가
+
 
 벤치마킹 개요 : 가장 흔히 접할 수 있는, 가장 처음 해봤을 법한 지뢰찾기
 
-주요 개발 내용 : 자신의 랭크 DB에 저장(진행중), 소스코딩 해석 독시젠
+주요 개발 내용 : 자신의 랭크 DB에 저장(진행중), 기능추가
 
 개발 내용(제목 예: 날짜 개발내용; 2019-10-10 메인화면 구현)
 프로그램 개발 : 10-10 rankDao 작성중, 10-14 왼좌 동시클릭 구현
 
-진행률(진행한 비율) : 20% ( 기본소스 )
+진행률(진행한 비율) : 50
 
 개발범위 : DB 연동, ERD
 
